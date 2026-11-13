@@ -13,3 +13,4 @@
 - Python
 - SQL
 - Bash
+- Snakemake
