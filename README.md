@@ -4,7 +4,7 @@
 
 - I'm a wet lab scientist since 2016, currently working on dry lab skills since 2022
 - Interested in bioinformatics, data science, neuroscience and drug discovery
-- Within bioinformatics, my main experience is in the [differential analysis of omics data](https://github.com/arlindomatias/bulk-rna-seq)
+- Within bioinformatics, my main experience is in the [differential analysis of omics data](https://github.com/arlindomatias/omics-analyses)
 - Here is my [website](https://arlindomatias.github.io/) for more information and contact
 
 ## Languages
